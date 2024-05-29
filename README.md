@@ -1,23 +1,3 @@
-### 🅷🅴🅻🅻🅾 🆆🅾🆁🅻🅳
-I'm rorz, and I spend most of my time writing JavaScript (Node.js, React) and thinking about web UI / UX.
-
-I'm currently working on [Verdn](https://verdn.com) — a tool for ecommerce stores to add environmental pledges to their products really easily.
-
-If you also like JavaScript, and you're passionate about building things that help the environment, you should reach out to me:
-
-`rory [at] verdn [dot] com`
-
-<!--
-**rorz/rorz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```ts
+  idea?.runWithIt?.()
+```
