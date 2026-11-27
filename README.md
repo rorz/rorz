@@ -5,7 +5,11 @@
   </picture>
 </p>
 
-Full-stack engineer and designer for over 10 years, and former YC founder.
+Full-stack engineer and designer for over 10 years.\
+Former YC founder.
+
+**Currently:** Applied AI, Building [Pud.dev.](https://pud.dev)\
+**Previously** CTO & co-founder of Kenobi.ai.
 
 <p>
   <a href="https://rorz.io/"><picture><source
@@ -27,9 +31,6 @@ Full-stack engineer and designer for over 10 years, and former YC founder.
     width="32"
     alt="X (@rorzio)"></picture></a>
 </p>
-
-**Currently:** Applied AI, Building [Pud.dev.](https://pud.dev)\
-**Previously** CTO & co-founder of Kenobi.ai.
 
 <!--### Selected work
 
